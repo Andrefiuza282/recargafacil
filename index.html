@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RecargaFácil Brasil</title>
+
+  <meta name="description" content="Recarregue seu celular com parceiros oficiais. SMS de confirmação enviado pela operadora." />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      background: #020617;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 26px;
+    }
+
+    main {
+      padding: 16px;
+      max-width: 480px;
+      margin: auto;
+    }
+
+    .card {
+      background: #111827;
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 14px;
+      box-shadow: 0 10px 20px rgba(0,0,0,.25);
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      border-radius: 14px;
+      border: 0;
+      background: #2563eb;
+      color: #fff;
+      font-size: 16px;
+      margin: 6px 0;
+      cursor: pointer;
+    }
+
+    button.secondary {
+      background: #1f2937;
+    }
+
+    .note {
+      font-size: 12px;
+      color: #9ca3af;
+      margin-top: 8px;
+    }
+
+    footer {
+      padding: 16px;
+      text-align: center;
+      font-size: 12px;
+      color: #9ca3af;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>RecargaFácil Brasil</h1>
+    <p>Recarga rápida, simples e segura</p>
+  </header>
+
+  <main>
+
+    <div class="card">
+      <h2>Escolha a operadora</h2>
+
+      <button onclick="openPartner()">Recarregar Vivo</button>
+      <button class="secondary" onclick="openPartner()">Recarregar Claro</button>
+      <button class="secondary" onclick="openPartner()">Recarregar TIM</button>
+      <button class="secondary" onclick="openPartner()">Recarregar Oi</button>
+
+      <div class="note">
+        Você será redirecionado para parceiros oficiais de recarga.
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Parceiros de recarga</h2>
+
+      <button onclick="window.open('https://www.mercadopago.com.br/recarga-celular','_blank')">
+        Mercado Pago
+      </button>
+
+      <button class="secondary" onclick="window.open('https://recargapay.com.br/','_blank')">
+        RecargaPay
+      </button>
+
+      <div class="note">
+        O SMS de confirmação é enviado pela própria operadora.
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Aviso importante</h2>
+      <p class="note">
+        Este site não realiza recargas diretamente. As recargas são processadas
+        por plataformas parceiras autorizadas. As marcas citadas pertencem aos
+        seus respectivos donos.
+      </p>
+    </div>
+
+  </main>
+
+  <footer>
+    © 2026 RecargaFácil Brasil
+  </footer>
+
+  <script>
+    function openPartner() {
+      const choose = confirm(
+        "Deseja abrir Mercado Pago?\nClique em Cancelar para RecargaPay."
+      );
+
+      if (choose) {
+        window.open(
+          "https://www.mercadopago.com.br/recarga-celular",
+          "_blank"
+        );
+      } else {
+        window.open(
+          "https://recargapay.com.br/",
+          "_blank"
+        );
+      }
+    }
+  </script>
+
+</body>
+</html>
